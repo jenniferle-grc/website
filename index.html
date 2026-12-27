@@ -1,1 +1,113 @@
-
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jennifer Le, designer</title>
+<meta name="claude:search" content="Portfolio website for Jennifer Le covering graphic design, marketing and UX/UI design. A single scrolling page with a sticky menu for home, projects and contact, in coral and plum. Project details are sample placeholders.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#ff7361;--ink:#2b1233;--bg:#fbfafc;--text:#2b1233;--soft:#ffe1dc;--blue:#bcd4ff;--lime:#dcef9b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1d0d23;--text:#f8eef9;--soft:#3b2043}}
+:root[data-theme=dark]{--bg:#1d0d23;--text:#f8eef9;--soft:#3b2043}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--text);font:400 1.05rem/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.05}
+h1{font-size:clamp(3.6rem,14vw,10rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(2.2rem,6vw,4rem);margin-bottom:1.5rem}
+h3{font-size:1.6rem}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;padding:.8rem 5vw}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav strong{font-family:"Bricolage Grotesque",sans-serif}
+nav div{display:flex;gap:.3rem}
+nav a{text-decoration:none;padding:.3rem .9rem;border-radius:99px;font-weight:600}
+nav a[aria-current]{background:var(--coral);color:var(--ink)}
+section,footer{padding:5rem 5vw}
+.hero{background:var(--coral);color:var(--ink);min-height:75vh;display:flex;flex-direction:column;justify-content:flex-end;gap:1.2rem}
+.hero p{font-size:clamp(1.2rem,2.5vw,1.7rem);max-width:34ch}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:3rem}
+.strip{background:var(--soft);padding-block:2.5rem}
+ol{padding-left:1.2rem;display:grid;gap:.4rem}
+article{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:2rem;margin-bottom:4rem;align-items:start}
+.cover{background:var(--c);color:var(--ink);aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:1rem;font-weight:600;border-radius:6px}
+article:first-of-type{grid-template-columns:1fr}
+article:first-of-type .cover{aspect-ratio:21/9}
+dt{font-weight:600;margin-top:.8rem}
+summary{cursor:pointer;font-weight:600;text-decoration:underline;margin-top:1rem}
+details p{margin-top:.5rem;max-width:65ch}
+blockquote{font:600 clamp(1.5rem,3.5vw,2.4rem)/1.3 "Bricolage Grotesque",sans-serif;max-width:28ch}
+footer{background:var(--ink);color:#fff}
+footer ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:1.5rem}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><strong>Jennifer Le</strong><div><a href="#home">Home</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+<main>
+<div id="home">
+<section class="hero">
+<h1>Jennifer Le</h1>
+<p>Graphic design, marketing and UX/UI. I design things people understand at a glance and can act on.</p>
+</section>
+<section class="two" aria-labelledby="about">
+<h2 id="about">About me</h2>
+<div><p>I work where brand meets product. Marketing taught me to ask what will make someone care, and UX taught me to check whether they can actually do the thing.</p><p>[Add two sentences: your background, and the role or internship you want next.]</p></div>
+</section>
+<section class="strip two" aria-label="Skills and process">
+<div><h3>Skills</h3><p>User research, wireframing, prototyping, design systems, brand identity, campaign design, content strategy. Figma, Canva and Adobe.</p></div>
+<div><h3>How I work</h3><ol><li>Learn who it’s for</li><li>Define the problem</li><li>Sketch and prototype</li><li>Test, then refine</li><li>Ship and measure</li></ol></div>
+</section>
+</div>
+<section id="projects">
+<h2>Projects</h2>
+<p style="margin-bottom:2rem">Sample projects for layout. Replace them with your own work.</p>
+<article style="--c:var(--coral)">
+<div class="cover">Cover image: booking app screens</div>
+<div><h3>Making appointment booking finishable</h3><p>UX/UI designer (sample)</p>
+<dl><dt>Problem</dt><dd>People abandoned booking when asked to create an account first.</dd><dt>Outcome</dt><dd>Guest booking raised completion from [X%] to [Y%] in [number] usability tests.</dd></dl>
+<details><summary>View case study: booking app</summary><p>Research: [who you spoke to and what they said]. Design: [sketches and prototype]. Testing: [what changed and why]. Next: [what you would improve].</p></details></div>
+</article>
+<article style="--c:var(--blue)">
+<div class="cover">Cover image: café launch campaign</div>
+<div><h3>Giving a new café a first-week crowd</h3><p>Marketing and graphic designer (sample)</p>
+<dl><dt>Problem</dt><dd>Neighbors didn’t know the café was opening.</dd><dt>Outcome</dt><dd>Posters and social posts brought [number] visits in week one.</dd></dl>
+<details><summary>View case study: café campaign</summary><p>Audience: [who]. Message: [the one idea]. Channels: [where it ran]. Result: [how you counted it].</p></details></div>
+</article>
+<article style="--c:var(--lime)">
+<div class="cover">Cover image: logo and brand kit</div>
+<div><h3>One identity for a scattered brand</h3><p>Brand designer (sample)</p>
+<dl><dt>Problem</dt><dd>Every flyer and post looked like a different business.</dd><dt>Outcome</dt><dd>A shared kit cut design time per post from [X] to [Y] minutes.</dd></dl>
+<details><summary>View case study: brand kit</summary><p>Audit: [what was inconsistent]. System: [logo, color, type, templates]. Handoff: [how the team uses it].</p></details></div>
+</article>
+<article style="--c:var(--soft)">
+<div class="cover" style="color:var(--text)">Cover image: website redesign</div>
+<div><h3>Helping visitors find what they came for</h3><p>UX designer (sample)</p>
+<dl><dt>Problem</dt><dd>Key information was buried three clicks deep.</dd><dt>Outcome</dt><dd>Testers found it in [Y] seconds, down from [X].</dd></dl>
+<details><summary>View case study: website redesign</summary><p>Findings: [what testing showed]. New structure: [sitemap]. Proof: [before and after].</p></details></div>
+</article>
+</section>
+<section class="strip" aria-label="Testimonial">
+<blockquote>“[A real quote from a manager, professor or client about working with you.]”</blockquote>
+<p>[Name, role]</p>
+</section>
+</main>
+<footer id="contact">
+<h2>Let’s work together</h2>
+<p>I’m looking for design and marketing roles and internships.</p>
+<ul><li>Email: [your email]</li><li>LinkedIn: [your profile link]</li><li>Resume: [your resume link]</li></ul>
+</footer>
+<script>
+const links=[...document.querySelectorAll('nav a')];
+function mark(){
+let current=links[0];
+links.forEach(a=>{if(document.querySelector(a.hash).getBoundingClientRect().top<innerHeight*.4)current=a});
+if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)current=links[2];
+links.forEach(a=>a===current?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
+}
+addEventListener('scroll',mark,{passive:true});mark();
+</script>
+</body>
+</html>
